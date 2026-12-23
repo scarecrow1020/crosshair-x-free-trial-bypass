@@ -88,3 +88,7 @@ no network calls. Read it before running it.
 | --- | --- |
 | `Install-CrosshairXFree.ps1` | The installer script |
 | `Install-CrosshairXFree.cmd` | Double-click wrapper that runs the script with `-ExecutionPolicy Bypass` |
+
+## License
+
+MIT
